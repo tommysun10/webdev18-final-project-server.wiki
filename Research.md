@@ -14,7 +14,7 @@ We create a website that hosts recipes. Users (both signed in and anonymous) can
 **Data Source:**
 Data will be mostly stored locally since each user will be creating their own recipes. Recipes that do not exist yet will be extracted via a search and then embedded into its own unique page, also stored locally.
 
-## **2.) Food Recipe Website:**
+## **2.) Tv Show Website:**
 
 **Problem Statement:**
 There are so many tv shows and streaming services offered that it is hard for people to pick a show to watch because they are overwhelmed with all the choices. There are websites that recommend popular and critically acclaimed shows, but there is no real sense of community on any of those websites. 
