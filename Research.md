@@ -27,3 +27,17 @@ Create a website where users can display what tv shows they are watching and wha
 
 **Data Source:**
 The website can use the APIs of the streaming services we listed above. All of those services have polished APIs that we can use to get our data. 
+
+## **3.) Fitness Instructor Portal:**
+
+**Problem Statement:**
+Today's exercise community is rapidly growing. From social media influencers, to personal fitness trainer blogs and videos, to group fitness classes, people are finding new ways to include exercise into their life. The most important part of this new atmosphere is that people are looking for fitness regimens that they enjoy, instead of dread. With so many different platforms that advertise their fitness models, it would be very beneficial to provide both instructors and consumers relevant, accurate, and diversified content.  
+
+**Target Audience:**
+The website would have a two-pronged purpose: create a community of fitness professionals, and expose people looking for new or different exercises to varied content. 
+
+**Solution Proposal:**
+Verified fitness professionals would be able to view each other's content, endorse other trainers that they have experience with. The interactions between professionals would be visible to laymen users, encouraging them to find new role models/instructors to follow. Users would be able to view content without signing in, but would have to create an account in order to set up their own playlists and favorites. We would use public API's such as YouTube and Instagram to load content. 
+
+**Data Source:**
+Data will be mostly stored locally for a user's favorites. Content will largely be fetched from API's such as Youtube and Instagram and only displayed on the browser, not stored in its full format. 
