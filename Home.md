@@ -8,3 +8,5 @@ Tommy is a second-year Computer Science and Business major. This is the first ti
 ### Dana
 I'm a rising senior studying Computer Science and Math. My co-op definitely taught me some bad coding practices, looking forward to reversing those here! I enjoy cooking, snowboarding, and dancing.  
 
+### Sai
+I am a rising senior studying Computer Science. This is also the first time I am doing web development. If I'm not coding, I am either playing spikeball or watching Netflix. 
