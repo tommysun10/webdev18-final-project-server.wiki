@@ -13,3 +13,17 @@ We create a website that hosts recipes. Users (both signed in and anonymous) can
 
 **Data Source:**
 Data will be mostly stored locally since each user will be creating their own recipes. Recipes that do not exist yet will be extracted via a search and then embedded into its own unique page, also stored locally.
+
+## **2.) Food Recipe Website:**
+
+**Problem Statement:**
+There are so many tv shows and streaming services offered that it is hard for people to pick a show to watch because they are overwhelmed with all the choices. There are websites that recommend popular and critically acclaimed shows, but there is no real sense of community on any of those websites. 
+
+**Target Audience:**
+The target audience is anyone who has a subscription to a streaming service such as Netflix, Hulu, HboGo, Showtime, PrimeVideo, and many more such services. The audience would be in the age group of 16-45 years old with a heavy emphasis on ages 16-25. 
+
+**Solution Proposal:**
+Create a website where users can display what tv shows they are watching and what episode they are on. Users can also connect with other users and see what shows the other person recommends or is currently watching. Users can chat with other users regarding a specific show/episode. Users can also view the platform’s most watched/liked shows to learn about more shows.
+
+**Data Source:**
+The website can use the APIs of the streaming services we listed above. All of those services have polished APIs that we can use to get our data. 
