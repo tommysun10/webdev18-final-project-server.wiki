@@ -5,3 +5,5 @@ For our website, we will have 4 different types of users. An anonymous user, gen
 The overall document object will be the "Culture" which represents the different types of cultures our recipes can be. Then we have an enumeration of "Meal" where it can be a Breakfast, Lunch, or Dinner". Lastly, each meal will contain at least one recipe. 
 
 Users (one of: anonymous, general, professional, user admin) can interact with Professional Users by viewing their recipes. Users have a "favorites" list which has a one to many relationship to recipes (one user can have many recipes on their list). Recipes and Cultures have a many to many relationship (a recipe can be of many cultures and a culture can have many recipes).
+
+![](https://github.com/tommysun10/webdev18-final-project/blob/master/UML%20Diagram.jpg)
