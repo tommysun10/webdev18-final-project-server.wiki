@@ -2,17 +2,17 @@
 Navigating to Cuisine list page: click on website title “Yummy”
 
 ## Anonymous User: 
-## Login: none
+###  Login: none
 An anonymous user is a user that can view the website without signing in. The anonymous user can navigate to the cuisine list page, can pick any of the cuisines and can view the recipes listed under each cuisine. An anonymous user does not have any functionality to save any information, ie. cannot follow any other user and cannot like any recipe. By clicking on the “Like” button of a recipe, an anonymous user gets redirected to a login page, since the user would have to sign in in order to Like a recipe and thus have it stored in their profile. An anonymous user can see other users’ profiles by clicking on the chef that has posted a recipe and can further navigate to other users’ profiles by clicking on a username from a user’s profile page that lists other users that they are following or that follow them. 
 
 ## Admin User: 
-## Login: admin/admin
+### Login: admin/admin
 	An administrative user is a user that has to be logged in and has special privileges. The admin user can view, post, update, and delete all listed recipes as well as can change user information and user role. In order to perform user-update operations, an admin user must navigate to the URL: “/admin” If a non-admin user tries to navigate to that URL, they will receive an error message requiring them to be logged in as an administrator. A user can become an administrator when another administrator designates them as such.   
 
 ## General User: 
-## Login: alice/alice
+###  Login: alice/alice
 	A general user is a user that is logged in and has viewing privileges and saving privileges. A general user is not allowed to create or update any recipes or cuisines, but can “Like” recipes which would lead to the recipes showing up on the user’s  profile page in the “Liked Recipes” list. Once a recipe has been liked, it cannot be liked again, however a user can un-like a recipe, causing it to be removed from their profile page. A general user can also view other users’ profiles and can follow other users. A follow action can be performed by viewing another user’s profile page and clicking the follow button. When User A follows User B, User B’s follower list updates to include User A and User A’s profile page updates to show User B in their following list. A user cannot follow another user again once already following, but can unfollow a user, and then re-follow a user if they so desire.
 
 ## Pro User: 
-## Login: bob/bob
+###  Login: bob/bob
 	A professional user is a user that is logged in and has viewing, saving, and creation privileges. Pro users are the set of users that create the content for the website. Each cuisine type is defined by a professional user. Within a cuisine type, a pro user can create a page for a specific recipe. The pro user has to specify the recipe title, ingredient list, and description of the instructions to create the recipe. The pro user also must attach an instructional video by searching the recipe and picking one from a list of returned videos chosen by the YouTube API. When viewing all recipes, a professional user can edit any recipe on the website, regardless of whether that recipe was created by the currently logged in pro user or a different pro user. The idea creates a Wikipedia-style recipe website, where each recipe is originally created by one person, but then has multiple collaborators over time. Pro users can also delete recipes and cuisines that have been posted. Pro users can follow other logged-in users and on their profiles can view their list of liked recipes, followers, and who they are following. 
